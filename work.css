@@ -1,0 +1,144 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: "MontserratBlack";
+    src: url("fonts/Montserrat-Black.ttf");
+}
+
+@font-face {
+    font-family: "Anta";
+    src: url("fonts/Anta-Regular.ttf");
+}
+
+body {
+    background: #5C9F8A;
+    padding: 40px;
+    margin-top: 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: "Anta", sans-serif;
+    min-height: 100vh;
+}
+
+header {
+    width: 100%;
+    max-width: 1500px;
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+}
+
+.left-header h1 {
+    font-family: "MontserratBlack";
+    font-size: 90px;
+    line-height: 80px;
+}
+
+.logo {
+    width: 150px;
+    height: auto;
+}
+
+.top-menu {
+    width: 100%;
+    max-width: 1500px;
+    display: flex;
+    justify-content: flex-end;
+    gap: 40px;
+    margin: 20px 0 25px 0;
+}
+
+.top-menu a {
+    font-family: "MontserratBlack";
+    font-size: 30px;
+    text-decoration: none;
+    color: black;
+}
+
+.main-box {
+    background: #D9D9D9;
+    border: 10px solid black;
+    border-radius: 20px;
+    max-width: 1500px;
+    width: 100%;
+    padding: 50px;
+}
+
+.main-box h2 {
+    font-family: "MontserratBlack";
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.intro-text {
+    font-size: 24px;
+    margin-bottom: 40px;
+}
+
+.section {
+    margin-top: 50px;
+}
+
+.section h3 {
+    font-family: "MontserratBlack";
+    font-size: 45px;
+    margin-bottom: 20px;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+
+.card {
+    background: white;
+    border: 5px solid black;
+    border-radius: 15px;
+    padding: 25px;
+    width: 320px;
+}
+
+.card h4 {
+    font-size: 28px;
+    font-family: "MontserratBlack";
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 18px;
+    margin-bottom: 15px;
+}
+
+.buttons a {
+    display: inline-block;
+    background: black;
+    color: white;
+    padding: 10px 20px;
+    font-size: 18px;
+    border-radius: 10px;
+    text-decoration: none;
+    margin-right: 10px;
+    margin-top: 5px;
+}
+
+.buttons a:hover {
+    opacity: 0.8;
+}
+
+footer {
+    margin-top: 40px;
+    text-align: center;
+    font-size: 24px;
+    font-family: "MontserratBlack";
+}
+
+footer a {
+    color: black;
+    text-decoration: underline;
+}
