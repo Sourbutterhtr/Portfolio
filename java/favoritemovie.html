@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>"My Favorite Movies"</title>
+</head>
+<body>
+  
+    <h1>"My Favorite Movies"</h1>
+  <ol id="ordered"></ol>   
+  <ul id="messageList"></ul> 
+
+  <script>
+
+    let favoriteMovies = ["Forrest Gump", "The Matrix", "Interstellar", "City of God", "Grave of the Fireflies"];
+
+     for (let i = 0; i < favoriteMovies.length; i++) {
+  console.log((i + 1) + ". " + favoriteMovies[i]);
+}
+
+      const ordered = document.getElementById("ordered");
+for (let i = 0; i < favoriteMovies.length; i++) {
+  ordered.innerHTML += `<li>${favoriteMovies[i]}</li>`;
+}
+
+      const messageList = document.getElementById("messageList");
+favoriteMovies.forEach(function(movie) {
+  messageList.innerHTML += `<li>I love: ${movie}!</li>`;
+});
+
+      let userMovies = [];
+const howMany = 5; 
+
+for (let i = 0; i < howMany; i++) {
+  const movie = prompt("Enter one of your favorite movies:");
+  if (movie && movie.trim() !== "") {
+    userMovies.push(movie.trim());
+  }
+}
+    userMovies.sort(); // A -> Z
+
+    const extraList = document.createElement("ol");
+document.body.appendChild(extraList);
+
+for (const movie of userMovies) {
+  extraList.innerHTML += `<li>That’s a good one:  ${movie}</li>`;
+}
+
+  </script>
+
+</body>
+</html>

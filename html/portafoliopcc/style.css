@@ -1,0 +1,93 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  background-image: url("blueback.jpg");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: "Funnel Display", sans-serif;
+}
+
+
+.page {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+
+header {
+  text-align: left;   
+  color: #0e0325;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 36px;
+}
+
+header h2 {
+  margin: 0;
+  font-size: 20px;
+  font-weight: normal;
+}
+
+
+main {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center; 
+  height: 100%;
+}
+
+main h1 {
+  font-size: 168px;
+  margin: 10px 0;
+  color: #0e0325;
+  transition: all 0.4s ease;
+}
+
+main h1:hover {
+  font-size: 180px;
+  color: #0FFCBE;
+}
+
+
+a.color {
+  color: #0e0325;
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a.color:hover {
+  color: #0FFCBE;
+}
+
+
+footer {
+  text-align: center;
+  font-size: 18px;
+  color: #0e0325;
+  font-weight: bold;
+  margin-top: 20px;
+}
+
+.about-main {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  min-height: 60vh; 
+  padding: 2rem;
+}
+
+.about-main p {
+  max-width: 800px;
+  font-size: 2rem;   
+  line-height: 1.9;
+}  

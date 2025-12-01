@@ -1,0 +1,112 @@
+body {
+  font-family: Arial, sans-serif;
+  text-align: center;
+  background-color: #f4f4f4;
+  padding-top: 50px;
+}
+
+h1 {
+  margin-bottom: 30px;
+}
+
+.game {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  width: 200px;
+  margin: 0 auto;
+}
+
+.button {
+  border: 0 solid #E5E7EB;
+  box-sizing: border-box;
+  color: #000;
+  display: flex;
+  font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  justify-content: center;
+  line-height: 1.75rem;
+  padding: .75rem 1.65rem;
+  position: relative;
+  text-align: center;
+  text-decoration: none;
+  width: 100%;
+  max-width: 200px;
+  cursor: pointer;
+  transform: rotate(-2deg);
+  user-select: none;
+  -webkit-user-select: none;
+  touch-action: manipulation;
+  transition: transform 0.15s ease, background-color 0.15s ease;
+}
+
+.button:focus {
+  outline: 0;
+}
+
+.button:after {
+  content: '';
+  position: absolute;
+  border: 1px solid #000;
+  bottom: 4px;
+  left: 4px;
+  width: calc(100% - 1px);
+  height: calc(100% - 1px);
+}
+
+.button:hover:after {
+  bottom: 2px;
+  left: 2px;
+}
+
+.button:hover {
+  transform: rotate(0deg) scale(1.05);
+}
+
+
+.button:active {
+  transform: scale(0.95) rotate(0deg);
+  box-shadow: 0 0 10px rgba(0,0,0,0.2);
+}
+
+
+.rock {
+  background-color: #A8A8A8; /
+}
+.paper {
+  background-color: #FDFD96; 
+}
+.scissors {
+  background-color: #FF6F61;
+}
+
+
+.rock:active {
+  background-color: #c0c0c0;
+}
+.paper:active {
+  background-color: #fff7b2;
+}
+.scissors:active {
+  background-color: #ff998f;
+}
+
+
+@media (min-width: 768px) {
+  .button-53 {
+    padding: .75rem 3rem;
+    font-size: 1.25rem;
+  }
+}
+
+#result {
+  margin-top: 20px;
+  font-size: 24px;
+  font-weight: bold;
+}
+
+#score {
+  font-size: 18px;
+  margin-top: 10px;
+}
